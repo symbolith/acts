@@ -27,7 +27,7 @@ the fix; a Remark is the rare exception, only when the text is already exact.
   new one only if none fits. Never restate what the fixed text already implies.
 - It belongs in another canon note (listed in Index Canon; Premise Writing the
   formalism (`factors/exogram/01M3MDCW62YHXPX8TK4AB47QJY.md`) names their roles)
-  or to the oracle, the two questions authorized and admission -> do not
+  or to the oracle, the two questions authorize and admit -> do not
   touch the formalism; say where it goes and stop. A vocabulary lesson goes to
   the ontology type and property notes, never to the Ontology Factors body (it
   is derived from them); the state and step summaries only restate the
@@ -37,13 +37,13 @@ Both may apply, but add nothing the fix already settles.
 
 ## Do
 
-1. State the lesson in one line: what was misread, the correct reading, and the rule that lacks it. Not crisp, or a rule already covers it -> ask.
+1. State the lesson in one line: what you misread, the reading the user gave, and the rule that lacks it. A defect you found yourself is no lesson; not crisp, or a rule already covers it -> ask.
 2. Draft the exact edit, swept over every site it touches, conforming to STYLE's
    All constraints and to NO USE BEFORE DEFINE.
 3. Show the `file:./exogram/20260518150627.md:LINE:COL` site and the verbatim change;
    every moved line included, never an outline; get approval. `--dry-run` stops here.
-4. Apply with Edit only (the Premise Writing the formalism Edit rule: never Write/`sed`/`echo`,
-   never the dataview-serializer blocks). If the file changed since approval, re-read and show the edit again.
+4. Apply by the Edit rule of Premise Writing the formalism, never the dataview-serializer blocks.
+   If the file changed since approval, re-read and show the edit again.
 5. Set `vetting: unread` in the note's frontmatter and STOP. Do not validate
    the change yourself; the user validates and sets `vetting: read`.
 
