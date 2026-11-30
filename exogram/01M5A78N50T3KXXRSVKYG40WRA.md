@@ -120,7 +120,7 @@ dv.paragraph(tree(roots, 0, []).join("\n"));
 
 ### Facts
 
-[Software Facts](01M3A6331BRKGA95S2MVP9QQWD.md)
+[Software Facts](01M7JF7FAW5ZMGD7RCTG0TJ3JD.md)
 
 - Using Facts (Factor)
     - Creating vocabulary (Factor)
