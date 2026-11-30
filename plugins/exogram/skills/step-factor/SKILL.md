@@ -20,7 +20,7 @@ allowed-tools: Read, Grep, Glob, Bash(just:*)
 
 ## Report
 
-- The factor's state, derived: succeeded when every member succeeded, failed when a member is `failed`, else the acts still open.
+- The factor's state as `just derive <note>` computes it, and the acts still open.
 - Set nothing on the factor note.
 
 ## Never

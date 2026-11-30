@@ -13,11 +13,13 @@ Paths are relative to the exogram workspace root.
 1. Recheck each open issue in the newest version, and close it as succeeded when the defect is gone, as suspended when its text is gone.
 2. Merge issues that one fix settles, and split an issue that needs two decisions.
 3. Move each issue to the one category its fix needs.
-4. Set the `follows` of every human task an issue keeps from being done.
+4. Within each category, merge or group the chains of issues by Premise Optimizing a net.
+5. Set the `follows` of every human task an issue keeps from being done.
 
 ## Premises
 
 - Premise Writing the formalism: `factors/exogram/01M3MDCW62YHXPX8TK4AB47QJY.md`
+- Premise Optimizing a net: `exogram/exogram/01M6ABZSPEATJ18ZSBCV29TN0M.md`
 
 ## Outputs
 
