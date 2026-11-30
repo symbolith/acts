@@ -1,0 +1,128 @@
+---
+aliases:
+  - Working Note Factors Configuration
+type:
+  - "[Type Design](01M5HP91XPHJJ32VJFRR9BP9E1.md)"
+comment: Working state of the acts and factors in the configuration of a factors, as a containment tree and an affordance tree.
+subject:
+  - "[Software Acts](01M3A6328V1FZSP45F54HD1TS6.md)"
+  - "[Software Factors Machine](01M66RH5VE3FPG5SF9S790YGCV.md)"
+references:
+  - "[Working Note Affords Hierarchy](01M5A78N50T3KXXRSVKYG40WRA.md)"
+  - "[Idea Mapping Act to Plugin and Skill](01M40Z02DWJY41ZW984T2M42DJ.md)"
+vetting: unread
+---
+
+## Containment
+
+- Symbolith (Factor)
+    - Work (Act)
+    - Add an agent (Act): Debugger
+- Claude (Factor)
+    - Add an agent (Act): Assistant
+- Terminal (Factor)
+    - Add an agent (Act): Operator
+- Rust (Factor)
+    - Add an agent (Act): Scripter
+- Web search (Factor)
+    - Add an agent (Act): Searcher
+- Write for each item (Factor)
+    - List the items (Act)
+    - Write about the item (Act)
+- Run a command for each item (Factor)
+    - Write the commands (Act)
+    - Run a command (Act)
+- Plan a day trip (Factor)
+    - Propose a trip (Factor)
+        - Find the sights (Act)
+        - Look up the sight (Act)
+        - Check the opening hours (Act)
+        - Fetch the forecast (Act)
+        - Gather the research (Act)
+        - Draft the itinerary (Act)
+        - Route the trip (Act)
+    - Review the trip (Act)
+- Request a revision (Factor)
+    - Revise the proposal (Act)
+    - Route the trip (Act)
+- Research (Factor)
+    - Compare the validators (Act)
+    - Propose a plan (Act)
+    - (Research) Review (Act)
+    - Write to exogram (Act)
+    - Talk with the agents (Act)
+- Messages (Factor)
+- Writing (Factor)
+- Review (Factor)
+- Trip (Factor)
+- Metamata (Factor)
+
+## Affordance
+
+- Work (Act)
+    - Add an agent (Act)
+    - Create an act (Act)
+        - Create a shape (Act)
+    - Create a factor (Act)
+        - Create an act (Act)
+        - Create a shape (Act)
+        - Check a factor (Act)
+        - Ask a person (Act)
+    - Create a shape (Act)
+    - Check a factor (Act)
+    - Ask a person (Act)
+    - Inspect an act (Act)
+    - Messages (Factor)
+        - Tell a person (Act)
+    - Writing (Factor)
+        - Write a fact (Act)
+            - Write a fact (Act), recursive
+        - Write for each item (Factor)
+    - Review (Factor)
+        - Review (Act)
+            - Request a change (Act)
+                - Inspect an act (Act)
+        - Create a review act (Act)
+    - Claude (Factor)
+    - Terminal (Factor)
+        - Run a command (Act)
+        - Run a command for each item (Factor)
+    - Rust (Factor)
+        - Run a script (Act)
+    - Web search (Factor)
+        - Search the web (Act)
+    - Trip (Factor)
+        - Plan a day trip (Factor)
+    - Research (Factor)
+    - Metamata (Factor)
+        - Talk with the assistant (Act)
+            - Create a factor (Act)
+- Review the trip (Act)
+    - Request a revision (Factor)
+- Compare the validators (Act)
+    - Create an act (Act)
+    - Create a factor (Act)
+    - Create a shape (Act)
+    - Check a factor (Act)
+    - Inspect an act (Act)
+    - Ask a person (Act)
+    - Tell a person (Act)
+    - Write a fact (Act)
+    - Write for each item (Factor)
+    - Review (Act)
+    - Create a review act (Act)
+    - Run a command (Act)
+    - Run a command for each item (Factor)
+    - Run a script (Act)
+    - Search the web (Act)
+- Propose a plan (Act)
+    - Search the web (Act)
+- (Research) Review (Act)
+    - Request a change (Act)
+- Write to exogram (Act)
+    - Run a command (Act)
+- Talk with the agents (Act)
+    - Create an act (Act)
+    - Ask a person (Act)
+    - Tell a person (Act)
+    - Inspect an act (Act)
