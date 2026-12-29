@@ -81,8 +81,8 @@ diff <(grep -oE '\[\^[A-Za-z0-9-]+\]:' "$F" | tr -d '[]^:' | sort -u) \
 # (no output = balanced; '<' lines are dead Sources, '>' lines are dangling Cites)
 
 # note links resolve to existing files
-grep -oE '\]\(([0-9A-HJKMNP-TV-Z]{26}|[0-9]{14}|[0-9a-f-]{36})\.md\)' "$F" | tr -d '])( ' | sort -u \
-  | while read -r f; do [ -n "$(find ../.. -name "$f" -not -path '*/.obsidian/*' -print -quit)" ] || echo "MISSING LINK: $f"; done
+grep -oE '\]\(([0-9A-HJKMNP-TV-Z]{26}|[0-9]{14}|[0-9a-f-]{36})(\.md)?\)' "$F" | tr -d '])( ' | sed 's/\.md$//' | sort -u \
+  | while read -r f; do [ -n "$(find ../.. -name "$f.md" -not -path '*/.obsidian/*' -print -quit)" ] || echo "MISSING LINK: $f"; done
 
 # em dash anywhere (forbidden), en dash outside a numeric range (page spans ok)
 grep -nP '\x{2014}' "$F"

@@ -12,7 +12,7 @@ so they track structure changes. Coverage:
 | check | rule | severity |
 | --- | --- | --- |
 | citation balance | every `[^id]` Cite resolves to a `[^id]:` Source, every Source is cited | error / warn (dead) |
-| note-link resolution | every `](NNNN.md)` target file exists in the exogram | error |
+| note-link resolution | every `](NNNN)` target file exists in the exogram | error |
 | em dash | `—` forbidden anywhere by STYLE | error |
 | en dash | `–` allowed only inside a numeric range (page spans); elsewhere flagged | error |
 | slop words | the STYLE slop list, body only | error |

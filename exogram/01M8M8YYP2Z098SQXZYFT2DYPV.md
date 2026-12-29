@@ -2,14 +2,14 @@
 aliases:
   - Working Note Factors Configuration
 type:
-  - "[Type Design](01M5HP91XPHJJ32VJFRR9BP9E1.md)"
+  - "[Type Design](01M5HP91XPHJJ32VJFRR9BP9E1)"
 comment: Working state of the acts and factors in the configuration of a factors, as a containment tree and an affordance tree.
 subject:
-  - "[Software Acts](01M3A6328V1FZSP45F54HD1TS6.md)"
-  - "[Software Factors Machine](01M66RH5VE3FPG5SF9S790YGCV.md)"
+  - "[Software Acts](01M3A6328V1FZSP45F54HD1TS6)"
+  - "[Software Factors Machine](01M66RH5VE3FPG5SF9S790YGCV)"
 references:
-  - "[Working Note Affords Hierarchy](01M5A78N50T3KXXRSVKYG40WRA.md)"
-  - "[Idea Mapping Act to Plugin and Skill](01M40Z02DWJY41ZW984T2M42DJ.md)"
+  - "[Working Note Affords Hierarchy](01M5A78N50T3KXXRSVKYG40WRA)"
+  - "[Idea Mapping Act to Plugin and Skill](01M40Z02DWJY41ZW984T2M42DJ)"
 vetting: unread
 ---
 

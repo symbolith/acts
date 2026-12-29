@@ -2,7 +2,7 @@
 aliases:
   - Writing an open call application
 type:
-  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV.md)"
+  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV)"
 hasIntent: An application that answers every requirement of the open call is ready to send.
 vetting: unread
 ---

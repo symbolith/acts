@@ -67,7 +67,7 @@ def frontmatter(path):
 
 
 def targets(values):
-    return [match[1] for value in values for match in re.finditer(r"([^\s\[\]()/|]+)\.md", value)]
+    return [match[1] for value in values for match in re.finditer(r"\]\((?:[^\s()]*/)?([^\s\[\]()/|:#.]+)(?:\.md)?\)", value)]
 
 
 def workspace(path):
@@ -523,7 +523,7 @@ def render(acts, notes=None):
         print(f"render-dag: {widest} columns, more than {WIDTH}", file=sys.stderr)
     if notes is None:
         return "\n".join(lines)
-    listing = [f"- `{entries[node][0]}` [{entries[node][1]}]({notes[node]}.md)" for node in sorted(entries, key=first.get) if node in notes]
+    listing = [f"- `{entries[node][0]}` [{entries[node][1]}]({notes[node]})" for node in sorted(entries, key=first.get) if node in notes]
     return "\n".join([START, "", "```text", *lines, "```", "", *listing, "", END])
 
 

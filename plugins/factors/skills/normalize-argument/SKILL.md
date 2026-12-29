@@ -48,7 +48,7 @@ An element carries a conclusion, never enumeration or source tokens like class o
 ## Grounding
 
 - Base every claim and its evidence on the project's ground-of-truth notes (named in Premise Writing the formalism), not the source's loose framing. An external citation is never the evidence.
-- Provenance always includes the formalism note: whatever a note is grounded in or derived from, `[Factors Machine Formalism](20260518150627.md)` must be among its `wasDerivedFrom` sources (see Note shapes).
+- Provenance always includes the formalism note: whatever a note is grounded in or derived from, `[Factors Machine Formalism](20260518150627)` must be among its `wasDerivedFrom` sources (see Note shapes).
 - Term diff: check the source's load-bearing terms against the ground-of-truth vocabulary. Re-ground a stale term to the canonical one, or drop it if the concept is absent. Never carry a term the ground-of-truth does not use.
 - Respect its hedges: a TODO, a simplification, or an out-of-scope remark bounds the claim. Reflect it in the `hasQualifier` list; do not assert past it.
 
@@ -57,7 +57,7 @@ An element carries a conclusion, never enumeration or source tokens like class o
 Frontmatter comes from the type's template in `facts/.templates/` of the exogram workspace root, read at run time; a Claim note uses `AmoClaim.md`.
 Element: short alias, one self-contained sentence in `comment` (no reference to its claim, so it stays reusable), empty body.
 Argument: alias `Argument <Claim alias>`, `hasClaim`, the slots, `wasDerivedFrom` as on its Claim, no `comment`, empty body; the Claim carries no slot.
-`wasDerivedFrom` always contains `[Factors Machine Formalism](20260518150627.md)`; a source rewritten in place keeps its own provenance beside it.
+`wasDerivedFrom` always contains `[Factors Machine Formalism](20260518150627)`; a source rewritten in place keeps its own provenance beside it.
 It may hold more than the formalism note: list every note the content was actually built from, such as the note reduced or a cited `Source`, and never drop one to leave a single source standing.
 A note consulted only to check the result, not to build it, is grounding, not derivation: keep it out of `wasDerivedFrom`.
 Mirror a cited `Source` in `references` as well.

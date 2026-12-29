@@ -13,7 +13,7 @@ Grep every field the query uses in `facts/properties.yaml` for its schema type; 
 
 ## Step 2: Settle the Query
 
-Defaults when the request does not say otherwise: `LIST WITHOUT ID link(file.link, file.aliases[0])`, filter `contains(field, this.file.name)`, `SORT file.aliases[0] ASC`, mode auto. State the defaults you took with the block.
+Defaults when the request does not say otherwise: `LIST WITHOUT ID "[" + file.aliases[0] + "](" + file.name + ")"`, filter `contains(field, this.file.name)`, `SORT file.aliases[0] ASC`, mode auto. State the defaults you took with the block.
 
 Ask one question only for a real fork: TABLE vs LIST when columns are unclear, GROUP BY (`rows.file.link`), a specific note id, or a non-auto mode.
 
@@ -69,7 +69,7 @@ Not supported: CALENDAR
 
 ### Link Creation
 - `link(path, [display])` - Create link with optional display text
-- `link(file.link, file.aliases[0])` - Link using first alias as display
+- `"[" + file.aliases[0] + "](" + file.name + ")"` - Key link with the first alias as display; `link(file.link, ...)` serializes with `.md`
 
 ### Containment Checks
 - `contains(object|list|string, value)` - Case-sensitive check

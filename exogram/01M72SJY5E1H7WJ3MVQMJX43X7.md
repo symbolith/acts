@@ -2,10 +2,10 @@
 aliases:
   - Working Note Operations on a Net of Acts
 type:
-  - "[Type Design](01M5HP91XPHJJ32VJFRR9BP9E1.md)"
+  - "[Type Design](01M5HP91XPHJJ32VJFRR9BP9E1)"
 subject:
-  - "[Premise Optimizing a net](01M6ABZSPEATJ18ZSBCV29TN0M.md)"
-  - "[Software Acts](01M3A6328V1FZSP45F54HD1TS6.md)"
+  - "[Premise Optimizing a net](01M6ABZSPEATJ18ZSBCV29TN0M)"
+  - "[Software Acts](01M3A6328V1FZSP45F54HD1TS6)"
 comment: The operations that improve a net of acts, the candidates a script finds for each, and the test the agent makes before it changes anything.
 vetting: unread
 ---

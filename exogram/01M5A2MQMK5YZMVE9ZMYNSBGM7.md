@@ -2,7 +2,7 @@
 aliases:
   - Finding open calls
 type:
-  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV.md)"
+  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV)"
 hasIntent: Open calls that fit the applicant and are still open are known.
 vetting: unread
 ---

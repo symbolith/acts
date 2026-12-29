@@ -86,7 +86,7 @@ What is referencable is referenced, never repeated.
 
 - `aliases[0]`: a title the user gave, verbatim; else the template's alias line decides the shape, and the title of an Act is an imperative sentence naming the state change, e.g. `Add CI for the TLC checks`.
 - `type`: the template chain, verbatim.
-- Every other key: the value from steps 3 and 4, a link as `"[<alias>](<id>.md)"`, a literal as a plain string; a link is data, never prose.
+- Every other key: the value from steps 3 and 4, a link as `"[<alias>](<id>)"`, a literal as a plain string; a link is data, never prose.
 - `vetting: unread`.
 
 ### 6. Preview

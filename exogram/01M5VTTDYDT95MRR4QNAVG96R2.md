@@ -2,12 +2,12 @@
 aliases:
   - Capturing an accommodation
 type:
-  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV.md)"
+  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV)"
 hasIntent: An accommodation and its provider are notes in the exogram.
 hasInput:
-  - "[Type Accommodation](01M5VTT9TYDG2GPWVC6D2EZT50.md)"
+  - "[Type Accommodation](01M5VTT9TYDG2GPWVC6D2EZT50)"
 hasPremise:
-  - "[Premise Tending an exogram](01M3MBPMFFWAA1FYBT30FKFYDR.md)"
+  - "[Premise Tending an exogram](01M3MBPMFFWAA1FYBT30FKFYDR)"
 vetting: unread
 ---
 
