@@ -6,19 +6,20 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent, AskUserQuestion, Tool
 
 # Clean Inbox
 
-Process the GTD inbox, the note typed `Type Inbox`, by triaging unprocessed items into proper exogram notes, tasks, or trash. Every relative path below is relative to the exogram workspace root.
+Process the GTD inbox, the folder `~/cloud/inbox/`, by triaging unprocessed items into proper exogram notes, tasks, or trash. Every relative path below is relative to the exogram workspace root.
 
 Every proposal shown to the user is a finished, researched change, so the user only answers yes or no.
 
 ## Step 0: Find the Inbox
 
-Search the exogram workspace root for `[Type Inbox](20260923141332.md)` in frontmatter, excluding `facts/.templates/` and the type note itself.
+Search the exogram workspace root for `[Type Inbox](20260923141332)` in frontmatter, excluding `facts/.templates/` and the type note itself.
 Member repositories are gitignored: search with `command grep -r` or `rg --no-ignore`.
-Exactly one hit is the inbox. Several hits: ask which one with `AskUserQuestion`. None: stop and say so. Never assume a path.
+Exactly one hit holds the task lists. Several hits: ask which one with `AskUserQuestion`. None: stop and say so.
+The inbox is the folder `~/cloud/inbox/`: the inbox note `20251025180803.md` and any other file.
 
 ## Step 1: Load Context
 
-1. Read the inbox note. Only content from the heading `Inbox`, of any level, onwards is inbox material. The task lists above it are NOT inbox; read their names at run time.
+1. Read the inbox note and every other file in the inbox. Read the task list names at run time.
 2. Read `facts/exogram.yaml` and `facts/properties.yaml`.
 3. Read every note typed `Type Exogram`, listed under `## Exograms` in the note Workspace Symbolith, `01M3PA7WS8GQQSWT00T1EMKTV1.md`; its `subject` names what the exogram holds.
 4. Inventory the lookup tools: CLIs on the host (`gws` for Google Contacts, Gmail, Calendar), MCP tools through `ToolSearch`, web search. Never say a source is unavailable before this inventory.
@@ -34,7 +35,7 @@ Re-read the inbox note.
 Group the raw lines into logical items, then the items into groups that need the same research: one person, one project, one topic.
 
 - Lines that continue each other, a label with its sub-items, a code block or tool output with its description, a multi-paragraph draft: one item.
-- A `##` section: one group.
+- A file other than the inbox note: one item.
 - Every person named in an item gets identified: the group carries the name and every number, address or hint from the item.
 - Gibberish is Trash.
 
@@ -89,11 +90,11 @@ Applying follows the note creation workflow of the Premise notes:
 
 - New note: ULID filename from `just ulid`, frontmatter from the type's template. Read the `AGENTS.md` in the root of the target exogram's repository first, if it has one, and the `hasPremise` notes of the acts it imports.
 - Task on a project: append a `- [ ]` line to the project note. A new project gets its Project note first.
-- Task on a task list: append to the matching list above the inbox heading.
+- Task on a task list: append to the matching list in the note typed `Type Inbox`.
 - Re-read the inbox note before each edit: the user edits it while the triage runs.
 
 ## Step 6: Report
 
-Delete inbox sections that are now empty, then report:
+Report:
 
 - Items still in the inbox, each with the reason
