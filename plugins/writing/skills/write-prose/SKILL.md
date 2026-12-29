@@ -27,7 +27,7 @@ This conversation carries style rules made for terse chat answers, and they spoi
 
 ## 0. Size
 
-Ask first how long the text will be, the three sizes below as the options. The answer picks the stages.
+Infer the size from the genre; ask only if open.
 
 | Size | Stages |
 |---|---|
