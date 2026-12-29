@@ -18,10 +18,10 @@ Run every command in `factors/`.
 1. The tracker is the Project note Writing the formalism (`factors/exogram/01M3MDS7RXMKZQYPV8HB9Y7R69.md`); a task is an Act note whose `isPartOf` reaches it, directly or through nested projects other than Backlog Writing the formalism (`factors/exogram/01M69E2471P0NGEJ30HV90VHY3.md`). Never read its serialized query result, it is stale between Obsidian runs; this one call lists the workable tasks, `hasState: intended` with every `follows` settled, oldest first with titles.
 
 ```
-for f in $(awk 'FNR==1{s=0} /^isPartOf:/{s=1;next} /^[^ ]/{s=0} s&&match($0,/\([^)]*\.md\)/){print substr($0,RSTART+1,RLENGTH-2), substr(FILENAME,9)}' exogram/*.md \
-  | awk 'BEGIN{member["01M3MDS7RXMKZQYPV8HB9Y7R69.md"]} {parent[NR]=$1; child[NR]=$2} END{do{grown=0; for(i=1;i<=NR;i++) if((parent[i] in member)&&!(child[i] in member)&&child[i]!="01M69E2471P0NGEJ30HV90VHY3.md"){member[child[i]]; grown=1; print "exogram/" child[i]}}while(grown)}' \
+for f in $(awk 'FNR==1{s=0} /^isPartOf:/{s=1;next} /^[^ ]/{s=0} s&&match($0,/\]\([^)]*\)/){parent=substr($0,RSTART+2,RLENGTH-3); child=substr(FILENAME,9); sub(/\.md$/,"",parent); sub(/\.md$/,"",child); print parent, child}' exogram/*.md \
+  | awk 'BEGIN{member["01M3MDS7RXMKZQYPV8HB9Y7R69"]} {parent[NR]=$1; child[NR]=$2} END{do{grown=0; for(i=1;i<=NR;i++) if((parent[i] in member)&&!(child[i] in member)&&child[i]!="01M69E2471P0NGEJ30HV90VHY3"){member[child[i]]; grown=1; print "exogram/" child[i] ".md"}}while(grown)}' \
   | xargs grep -l 'hasState: intended' | sort); do
-  sed -n '/^follows:/,/^[^ ]/p' "$f" | grep -o '([^)]*\.md)' | tr -d '()' | sed 's|^|exogram/|' | xargs -r grep -L -E 'hasState: (succeeded|failed|suspended|canceled)' | grep -q . \
+  sed -n '/^follows:/,/^[^ ]/p' "$f" | grep -oE '\]\([^)]*\)' | sed -E 's|^\]\(|exogram/|; s|(\.md)?\)$|.md|' | xargs -r grep -L -E 'hasState: (succeeded|failed|suspended|canceled)' | grep -q . \
     || printf '%s %s\n' "$f" "$(awk '/^aliases:/{getline; sub(/^  - /,""); gsub(/"/,""); print; exit}' "$f")"
 done
 ```

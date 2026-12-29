@@ -40,7 +40,7 @@ Add a note type to the `facts/exogram/` folder of the exogram workspace root. Al
 Read the ontology notes (`type: Type Ontology`) and the existing type notes. Decide:
 
 - `isDefinedBy`: a list with exactly one ontology note. Every type has one. Generic note kinds and types that describe the exogram itself belong to Ontology Exogram.
-- `subClassOf`: a list of links, usually one, to type notes, e.g. `"[Type Activity](20260426153348.md)"`, or a markdown link to the full URI when the superclass has no note, e.g. `"[prov:Entity](http://www.w3.org/ns/prov#Entity)"`. Never a bare prefixed term.
+- `subClassOf`: a list of links, usually one, to type notes, e.g. `"[Type Activity](20260426153348)"`, or a markdown link to the full URI when the superclass has no note, e.g. `"[prov:Entity](http://www.w3.org/ns/prov#Entity)"`. Never a bare prefixed term.
 - Subtypes: existing types that become subclasses of the new type. Their current `subClassOf` moves up to the new type when it still holds for all of them.
 - `disjointWith`: types no note may carry together with this one, e.g. Success, Plan and Failure pairwise. Set it on BOTH sides.
 - Own properties: only what a note of this type carries today, each required or optional, never copied from a sibling type. Nothing is inherited: a note carries only the properties of the types in its `type`, and lists a supertype to carry that supertype's properties. Each property must have a property note, and that note's `domain` must name this type or a supertype of it, or be absent. Use `/exogram:create-property` for new ones and for a domain that needs widening.
@@ -60,9 +60,9 @@ Body: copy the body of `.templates/Type.md` verbatim, the `Supertypes`, `Subtype
 
 ### 5. Update the Schema
 
-`exogram.yaml` is generated, never edited: `just templates` appends `'[Type <Title>](<id>.md)'` to `properties.type.items.enum` and `- $ref: types/<Title>.yaml` to `allOf`.
+`exogram.yaml` is generated, never edited: `just templates` appends `'[Type <Title>](<id>)'` to `properties.type.items.enum` and `- $ref: types/<Title>.yaml` to `allOf`.
 
-`types/<Title>.yaml` is generated, never written by hand. It is built from the type note's `requiredProperty` and `optionalProperty` only. Both are lists of entries: `property` links the property note, optional `type` links the type the value must be an instance of, optional `value` links the note the value must contain, optional `comment` says what the property means on this type and is put before the property note's `comment` as the property's `description` in the type file. That is where a property is attached to a type. Type chains are deprecated: a note lists only its own type, and `subClassOf` is read by `just validate` alone, for `type` targets, supertype constraints and `domain`. Only when a query selects notes by a supertype does the type note demand it, with a `requiredProperty` entry of `property: "[Property type](20260923120432.md)"` and `value` the supertype. Never define a property on a type note; a property is defined by its property note, from which `properties.yaml` is generated.
+`types/<Title>.yaml` is generated, never written by hand. It is built from the type note's `requiredProperty` and `optionalProperty` only. Both are lists of entries: `property` links the property note, optional `type` links the type the value must be an instance of, optional `value` links the note the value must contain, optional `comment` says what the property means on this type and is put before the property note's `comment` as the property's `description` in the type file. That is where a property is attached to a type. Type chains are deprecated: a note lists only its own type, and `subClassOf` is read by `just validate` alone, for `type` targets, supertype constraints and `domain`. Only when a query selects notes by a supertype does the type note demand it, with a `requiredProperty` entry of `property: "[Property type](20260923120432)"` and `value` the supertype. Never define a property on a type note; a property is defined by its property note, from which `properties.yaml` is generated.
 
 The link string must be byte-identical in the enum, the type file `const`, and the template.
 
@@ -74,9 +74,9 @@ Only the alias line and the body are hand-written and the generator keeps them. 
 
 ### 7. Rewire the Subtypes
 
-For each subtype note set `subClassOf` to the single item `"[Type <Title>](<id>.md)"` and `vetting: unread`. Touch nothing between dataview-serializer result markers.
+For each subtype note set `subClassOf` to the single item `"[Type <Title>](<id>)"` and `vetting: unread`. Touch nothing between dataview-serializer result markers.
 
-Then copy into each subtype note the entries of the new type the subtype should carry and run `just templates`. Existing notes stay as they are: they never list the new supertype. Only when a query selects notes by the new type, add to each subtype note the `requiredProperty` entry with `property: "[Property type](20260923120432.md)"` and `value: "[Type <Title>](<id>.md)"`, and insert `"[Type <Title>](<id>.md)"` into `type` of EVERY existing note of a subtype, right after the subtype entry; `just validate` reports `missing [Type <Title>](<id>.md)` on every note that lacks it; run it until clean.
+Then copy into each subtype note the entries of the new type the subtype should carry and run `just templates`. Existing notes stay as they are: they never list the new supertype. Only when a query selects notes by the new type, add to each subtype note the `requiredProperty` entry with `property: "[Property type](20260923120432)"` and `value: "[Type <Title>](<id>)"`, and insert `"[Type <Title>](<id>)"` into `type` of EVERY existing note of a subtype, right after the subtype entry; `just validate` reports `missing [Type <Title>](<id>)` on every note that lacks it; run it until clean.
 
 ### 8. Verify
 

@@ -2,14 +2,14 @@
 aliases:
   - Capturing an open call
 type:
-  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV.md)"
+  - "[Type Factor Template](01M59Z1KXCTY0CAPX2E9WA0YAV)"
 hasIntent: An open call, its event and its issuer are notes in the exogram.
 hasInput:
-  - "[Type Open Call](01M5A0WB7Q84AEZSEJS2QXRXBY.md)"
-  - "[Type Event](01M5A0WCRKXBGGNNZ1W79XZ6P0.md)"
-  - "[Type Art Form](01M5A0WEH2KREXFWRTPWET6QKN.md)"
+  - "[Type Open Call](01M5A0WB7Q84AEZSEJS2QXRXBY)"
+  - "[Type Event](01M5A0WCRKXBGGNNZ1W79XZ6P0)"
+  - "[Type Art Form](01M5A0WEH2KREXFWRTPWET6QKN)"
 hasPremise:
-  - "[Premise Tending an exogram](01M3MBPMFFWAA1FYBT30FKFYDR.md)"
+  - "[Premise Tending an exogram](01M3MBPMFFWAA1FYBT30FKFYDR)"
 vetting: unread
 ---
 
